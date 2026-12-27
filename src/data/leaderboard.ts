@@ -1,0 +1,40 @@
+import { LeaderboardEntry } from "@/types/typepro";
+
+export const SAMPLE_LEADERBOARD: Record<"daily" | "weekly" | "alltime", LeaderboardEntry[]> = {
+  daily: [
+    { id: "d1", name: "MochiPaws", avatar: "🐱", avatarBg: "#FFDCF1", wpm: 112, accuracy: 99, level: 9, streak: 14 },
+    { id: "d2", name: "NovaKeys", avatar: "⚡", avatarBg: "#E9DDFF", wpm: 104, accuracy: 98, level: 8, streak: 9 },
+    { id: "d3", name: "CloudySkye", avatar: "☁️", avatarBg: "#BDEBFF", wpm: 96, accuracy: 97, level: 7, streak: 11 },
+    { id: "d4", name: "PixelFox", avatar: "🦊", avatarBg: "#FEF3C7", wpm: 89, accuracy: 98, level: 6, streak: 6 },
+    { id: "d5", name: "BerryMint", avatar: "🍓", avatarBg: "#D1FAE5", wpm: 84, accuracy: 96, level: 6, streak: 5 },
+    { id: "d6", name: "AlexCoder", avatar: "🚀", avatarBg: "#E0E7FF", wpm: 79, accuracy: 95, level: 5, streak: 4 },
+    { id: "d7", name: "PriyaTypes", avatar: "✨", avatarBg: "#FCE7F3", wpm: 74, accuracy: 97, level: 5, streak: 7 },
+    { id: "d8", name: "SunnyBean", avatar: "🌻", avatarBg: "#FEF9C3", wpm: 68, accuracy: 94, level: 4, streak: 3 },
+    { id: "d9", name: "BobaTea", avatar: "🧋", avatarBg: "#EDE9FE", wpm: 63, accuracy: 96, level: 4, streak: 2 },
+    { id: "d10", name: "StarryOwl", avatar: "🦉", avatarBg: "#DBEAFE", wpm: 58, accuracy: 93, level: 3, streak: 2 },
+  ],
+  weekly: [
+    { id: "w1", name: "NovaKeys", avatar: "⚡", avatarBg: "#E9DDFF", wpm: 118, accuracy: 99, level: 9, streak: 18 },
+    { id: "w2", name: "MochiPaws", avatar: "🐱", avatarBg: "#FFDCF1", wpm: 115, accuracy: 98, level: 9, streak: 14 },
+    { id: "w3", name: "LumiSpark", avatar: "🌟", avatarBg: "#FEF3C7", wpm: 107, accuracy: 99, level: 8, streak: 12 },
+    { id: "w4", name: "CloudySkye", avatar: "☁️", avatarBg: "#BDEBFF", wpm: 99, accuracy: 97, level: 7, streak: 11 },
+    { id: "w5", name: "KawaiiKey", avatar: "🎀", avatarBg: "#FCE7F3", wpm: 94, accuracy: 96, level: 7, streak: 8 },
+    { id: "w6", name: "PixelFox", avatar: "🦊", avatarBg: "#FEF3C7", wpm: 91, accuracy: 98, level: 6, streak: 6 },
+    { id: "w7", name: "BerryMint", avatar: "🍓", avatarBg: "#D1FAE5", wpm: 86, accuracy: 97, level: 6, streak: 5 },
+    { id: "w8", name: "RoboTamer", avatar: "🤖", avatarBg: "#E0F2FE", wpm: 82, accuracy: 95, level: 5, streak: 9 },
+    { id: "w9", name: "AlexCoder", avatar: "🚀", avatarBg: "#E0E7FF", wpm: 77, accuracy: 95, level: 5, streak: 4 },
+    { id: "w10", name: "PriyaTypes", avatar: "✨", avatarBg: "#FCE7F3", wpm: 73, accuracy: 96, level: 5, streak: 7 },
+  ],
+  alltime: [
+    { id: "a1", name: "MochiPaws", avatar: "🐱", avatarBg: "#FFDCF1", wpm: 134, accuracy: 99, level: 10, streak: 42 },
+    { id: "a2", name: "HyperTap", avatar: "💎", avatarBg: "#BDEBFF", wpm: 129, accuracy: 99, level: 10, streak: 36 },
+    { id: "a3", name: "NovaKeys", avatar: "⚡", avatarBg: "#E9DDFF", wpm: 124, accuracy: 98, level: 9, streak: 29 },
+    { id: "a4", name: "LumiSpark", avatar: "🌟", avatarBg: "#FEF3C7", wpm: 116, accuracy: 99, level: 9, streak: 22 },
+    { id: "a5", name: "LavenderCat", avatar: "🎧", avatarBg: "#EDE9FE", wpm: 109, accuracy: 97, level: 8, streak: 19 },
+    { id: "a6", name: "CloudySkye", avatar: "☁️", avatarBg: "#BDEBFF", wpm: 102, accuracy: 98, level: 7, streak: 15 },
+    { id: "a7", name: "KawaiiKey", avatar: "🎀", avatarBg: "#FCE7F3", wpm: 97, accuracy: 97, level: 7, streak: 12 },
+    { id: "a8", name: "PixelFox", avatar: "🦊", avatarBg: "#FEF3C7", wpm: 93, accuracy: 98, level: 6, streak: 10 },
+    { id: "a9", name: "BerryMint", avatar: "🍓", avatarBg: "#D1FAE5", wpm: 88, accuracy: 96, level: 6, streak: 8 },
+    { id: "a10", name: "RoboTamer", avatar: "🤖", avatarBg: "#E0F2FE", wpm: 85, accuracy: 96, level: 5, streak: 9 },
+  ],
+};
